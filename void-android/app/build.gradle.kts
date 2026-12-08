@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.void"
+    namespace = "com.example.voidapp"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.example.void"
+        applicationId = "com.example.voidapp"
         minSdk = 28
         targetSdk = 34
         versionCode = 1
