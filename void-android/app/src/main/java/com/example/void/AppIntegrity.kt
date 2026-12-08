@@ -1,4 +1,4 @@
-package com.example.void
+package com.example.voidapp
 
 import android.content.Context
 import android.content.pm.PackageManager
