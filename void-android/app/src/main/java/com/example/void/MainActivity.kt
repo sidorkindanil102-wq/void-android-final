@@ -23,10 +23,7 @@ class MainActivity : ComponentActivity() {
             WindowManager.LayoutParams.FLAG_SECURE,
             WindowManager.LayoutParams.FLAG_SECURE
         )
-        if (!BuildConfig.DEBUG && android.os.Debug.isDebuggerConnected()) {
-            finish()
-            return
-        }
+       
         enableEdgeToEdge()
         setContent {
             MaterialTheme {
