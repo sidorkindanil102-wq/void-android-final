@@ -1,4 +1,4 @@
-package com.example.void
+package com.example.voidapp
 
 import java.util.Date
 import java.util.UUID
