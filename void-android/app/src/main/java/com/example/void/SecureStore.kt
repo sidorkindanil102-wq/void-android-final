@@ -1,4 +1,4 @@
-package com.example.void
+package com.example.voidapp
 
 import android.content.Context
 import androidx.security.crypto.EncryptedSharedPreferences
