@@ -5,10 +5,9 @@ import java.util.UUID
 
 sealed class MessageType {
     data object Text : MessageType()
-    data object Voice : MessageType()
+    data class Voice(val filePath: String? = null) : MessageType()
     data class Image(val data: ByteArray) : MessageType() {
-        override fun equals(other: Any?): Boolean =
-            other is Image && data.contentEquals(other.data)
+        override fun equals(other: Any?): Boolean = other is Image && data.contentEquals(other.data)
         override fun hashCode(): Int = data.contentHashCode()
     }
     data class Video(val uri: String) : MessageType()
@@ -31,6 +30,18 @@ data class Chat(
     var avatarColor: String = "39FF14",
     var avatarData: ByteArray? = null,
     var isOnline: Boolean = false,
-    var bio: String = "",
-    var birthday: String = ""
+    var bio: String = "Люблю анонимность",
+    var birthday: String = "01.01.2000",
+    var unread: Int = 0
 )
+
+enum class Wallpaper(val key: String, val title: String) {
+    NONE("none", "Без обоев"),
+    CITY("city", "Город"),
+    WAVES("waves", "Волны"),
+    DARK("dark", "Графит");
+
+    companion object {
+        fun fromKey(key: String): Wallpaper = entries.find { it.key == key } ?: WAVES
+    }
+}
