@@ -52,7 +52,7 @@ dependencies {
     implementation("androidx.security:security-crypto:1.1.0-alpha06")
     implementation("com.google.crypto.tink:tink-android:1.15.0")
     implementation("com.squareup.okhttp3:okhttp:4.12.0")
-    implementation("info.guardianproject:tor-android:0.4.8.10")
+    implementation("com.github.n8fr8:tor-android:0.4.8.10")
     implementation("info.guardianproject:jtorctl:0.4.5.7")
     implementation("androidx.camera:camera-camera2:1.3.4")
     implementation("androidx.camera:camera-lifecycle:1.3.4")
