@@ -97,7 +97,7 @@ fun MessageBubble(message: Message, onDelete: () -> Unit) {
                 }
             }
             DropdownMenu(expanded = showMenu, onDismissRequest = { showMenu = false }, containerColor = VoidTheme.Card) {
-                DropdownMenuItem(text = { Text("Удалить", color = Color.Red) }, leadingIcon = { Icon(Icons.Default.Delete, null, tint = Color.Red) }, onClick = { showMenu = false; onDelete() })
+                DropdownMenuItem(text = { Text("Удалить", color = Color.Red) }, onClick = { showMenu = false; onDelete() })
             }
         }
     }
