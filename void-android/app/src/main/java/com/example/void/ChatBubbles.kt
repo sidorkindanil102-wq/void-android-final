@@ -117,7 +117,8 @@ private fun MessageMeta(time: String, isMe: Boolean, isRead: Boolean) {
 
 @Composable
 fun ContactProfileDialog(chat: Chat, onDismiss: () -> Unit) {
-    val store = remember { SecureStore(LocalContext.current) }
+    val ctx = LocalContext.current
+    val store = SecureStore(ctx)
     Dialog(onDismissRequest = onDismiss) {
         Surface(shape = RoundedCornerShape(16.dp), color = VoidTheme.Card, modifier = Modifier.fillMaxWidth()) {
             Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(20.dp)) {
