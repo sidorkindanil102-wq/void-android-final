@@ -139,7 +139,7 @@ object ConnectionManager {
                     socksPort = port
                     return true
                 }
-                val st = srv.status ?: ""
+                val st = ""
                 if (st.isNotEmpty() && st != lastState) {
                     lastState = st
                     addLog("Tor: $st")
